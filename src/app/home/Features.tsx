@@ -3,7 +3,7 @@ import featureFreeSrc from "public/assets/feature-free.svg";
 import featureUSSrc from "public/assets/feature-us.svg";
 import featurePrivacySrc from "public/assets/feature-privacy.svg";
 import featureOpenSourceSrc from "public/assets/feature-open-source.svg";
-import { Link } from "components/documentation";
+
 
 const FEATURES = [
   {
@@ -24,15 +24,7 @@ const FEATURES = [
   {
     src: featureOpenSourceSrc,
     title: "Open-Source",
-    text: (
-      <>
-        OpenResume is an open-source project, and its source code can be viewed
-        by anyone on its{" "}
-        <Link href="https://github.com/xitanggg/open-resume">
-          GitHub repository
-        </Link>
-      </>
-    ),
+    text: "OpenResume is an open-source project, and its source code can be viewed by anyone on its GitHub repository",
   },
 ];
 
