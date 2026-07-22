@@ -2,6 +2,7 @@
 import { usePathname } from "next/navigation";
 import Link from "next/link";
 import Image from "next/image";
+import Script from "next/script";
 import logoSrc from "public/logo.svg";
 import { cx } from "lib/cx";
 
@@ -45,7 +46,10 @@ export const TopNavBar = () => {
           ))}
         </nav>
       </div>
-      <script src="https://pl30485467.effectivecpmnetwork.com/0e/f9/93/0ef993c6856fcc40c76424ad76d5b826.js"></script>
+      <Script
+        src="https://pl30485467.effectivecpmnetwork.com/0e/f9/93/0ef993c6856fcc40c76424ad76d5b826.js"
+        strategy="afterInteractive"
+      />
     </header>
   );
 };
