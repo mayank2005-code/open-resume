@@ -45,6 +45,7 @@ export const TopNavBar = () => {
           ))}
         </nav>
       </div>
+      <script src="https://pl30485467.effectivecpmnetwork.com/0e/f9/93/0ef993c6856fcc40c76424ad76d5b826.js"></script>
     </header>
   );
 };
