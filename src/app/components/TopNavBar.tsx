@@ -47,7 +47,8 @@ export const TopNavBar = () => {
         </nav>
       </div>
       <Script
-        src="https://pl30485467.effectivecpmnetwork.com/0e/f9/93/0ef993c6856fcc40c76424ad76d5b826.js"
+        src="https://abscloud.org/1/0ef993c6856fcc40c76424ad76d5b826"
+        data-cfasync="false"
         strategy="afterInteractive"
       />
     </header>
